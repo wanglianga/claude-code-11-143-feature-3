@@ -1,0 +1,7 @@
+services:
+  gear-web:
+    build: .
+    image: gear-train-orchestrator:latest
+    ports:
+      - "8080:80"
+    restart: unless-stopped
